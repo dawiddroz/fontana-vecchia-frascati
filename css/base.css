@@ -56,7 +56,7 @@ h1, h2, h3, .wordmark {
 
 .container { width: min(1160px, 92%); margin-inline: auto; }
 
-.section { padding: 110px 0; position: relative; }
+.section { padding: 88px 0; position: relative; }
 .section--light { background: var(--ivory); color: #241C12; }
 .section--light .muted { color: #6E6252; }
 .section--light .accent-italic { color: var(--gold); }
