@@ -1,0 +1,18 @@
+/* ============================================================
+   Ristorante Fontana Vecchia — Frascati
+   Design system: lusso marino (pesce elegante)
+   ============================================================ */
+:root {
+  --ink: #0B1522;        /* blu notte — sfondo principale */
+  --marble: #13233A;     /* blu profondo — card/sfondi alt */
+  --gold: #C6A664;       /* ottone — accent primario */
+  --gold-soft: #E4CDA0;  /* ottone chiaro — testo accent su dark */
+  --ivory: #F4F0E8;      /* avorio — testo principale */
+  --muted: #93A1B4;      /* grigio-blu — testo secondario */
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --header-h: 72px;
+  --radius: 2px;         /* rounded-sm: spigoli vivi, lusso */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}

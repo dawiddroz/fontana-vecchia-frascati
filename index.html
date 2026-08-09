@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ristorante Fontana Vecchia — Frascati · Cucina di mare</title>
+<meta name="description" content="Ristorante di pesce a Frascati: materia prima selezionata, cucina di mare e servizio attento. Via Don Bosco 61. Prenotazione obbligatoria.">
+<meta name="keywords" content="ristorante pesce Frascati, ristorante Frascati, cucina di mare Castelli Romani, Fontana Vecchia">
+<meta name="geo.region" content="IT-RM">
+<meta name="geo.placename" content="Frascati">
+<link rel="canonical" href="https://dawiddroz.github.io/fontana-vecchia-frascati/">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Ristorante Fontana Vecchia — Frascati">
+<meta property="og:description" content="La cucina di mare, senza compromessi. Via Don Bosco 61, Frascati.">
+<meta property="og:locale" content="it_IT">
+<link rel="preload" href="fonts/font-00.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/font-05.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-italic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Ristorante Fontana Vecchia",
+  "servesCuisine": "Pesce",
+  "priceRange": "$$$",
+  "telephone": "+3906****9788",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Via Don Bosco, 61",
+    "addressLocality": "Frascati",
+    "postalCode": "00044",
+    "addressRegion": "RM",
+    "addressCountry": "IT"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "537"
+  }
+}
+</script>
+<noscript>
+<style>
+.reveal, .hero__badge, .hero__title .word span, .hero__sub, .hero__status,
+.hero__cta, .hero__stats, .hero__scroll, .dish-card, .review-card, .gallery-scroll figure {
+  opacity: 1 !important; transform: none !important;
+}
+</style>
+</noscript>
+</head>
+<body>
+<a class="skip-link" href="#main">Salta al contenuto</a>
+<div class="progress-bar" aria-hidden="true"></div>
+
+<!-- Topbar -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="topbar__left">
+      <span>Via Don Bosco, 61 — Frascati</span>
+      <span class="topbar__sep" aria-hidden="true">|</span>
+      <a href="tel:+39069419788">06 941 9788</a>
+    </div>
+    <div id="statusPill" class="status-pill" role="status" aria-live="polite">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span id="statusText">Verifica orari...</span>
+    </div>
+  </div>
+</div>
+
+<!-- Nav -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#top" class="wordmark">Fontana <em>Vecchia</em></a>
+    <nav class="nav__links" id="navMenu" aria-label="Navigazione principale">
+      <a href="#storia">La storia</a>
+      <a href="#specialita">Specialità</a>
+      <a href="#galleria">Galleria</a>
+      <a href="#recensioni">Recensioni</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+    <div class="nav__cta">
+      <a href="tel:+39069419788" class="btn btn--gold">Prenota</a>
+      <button class="nav__burger" id="navBurger" aria-expanded="false" aria-controls="navMenu" aria-label="Apri menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- Hero -->
+<section class="hero" id="top" aria-label="Presentazione">
+  <div class="hero__bg">
+    <img src="img/hero.jpg" alt="Cucina di mare del Ristorante Fontana Vecchia" width="1600" height="1000" fetchpriority="high" onerror="this.classList.add('img-fallback')">
+  </div>
+  <div class="hero__overlay" aria-hidden="true"></div>
+  <div class="container hero__inner">
+    <span class="hero__badge">Ristorante di pesce · Frascati</span>
+    <h1 class="hero__title" id="heroTitle">
+      <span class="word"><span>La</span></span>
+      <span class="word"><span>cucina</span></span>
+      <span class="word"><span>di</span></span>
+      <span class="word"><span>mare,</span></span>
+      <span class="word"><span class="accent-italic">senza</span></span>
+      <span class="word"><span class="accent-italic">compromessi.</span></span>
+    </h1>
+    <p class="hero__sub">Da anni il punto di riferimento di Frascati per chi cerca il pesce vero: materia prima selezionata, servizio attento, un'atmosfera che non dimentichi.</p>
+    <p class="hero__status" id="heroStatus"><span class="status-dot" aria-hidden="true"></span><span id="heroStatusText">Verifica orari...</span></p>
+    <div class="hero__cta">
+      <a href="tel:+39069419788" class="btn btn--gold">Prenota un tavolo</a>
+      <a href="#contatti" class="btn btn--outline">Come raggiungerci</a>
+    </div>
+    <div class="hero__stats">
+      <div class="stat">
+        <div class="stat-number"><span class="counter" data-count="4.7" data-decimals="1"></span></div>
+        <div class="stat-label">Rating Google</div>
+        <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+      </div>
+      <div class="stat">
+        <div class="stat-number"><span class="counter" data-count="537" data-suffix=""></span></div>
+        <div class="stat-label">Recensioni</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number"><span class="counter" data-count="4.6" data-decimals="1"></span></div>
+        <div class="stat-label">TripAdvisor</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number"><span class="counter" data-count="484" data-suffix=""></span></div>
+        <div class="stat-label">Seguaci Facebook</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero__scroll" aria-hidden="true">
+    <span>Scorri</span>
+    <div class="hero__wheel"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- Ticker -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Pesce fresco del giorno</span><span>Antipasti di mare</span><span>Primi di pesce</span><span>Grigliata del giorno</span><span>Frittura di paranza</span><span>Dolci della casa</span><span>Selezione di vini</span>
+    <span>Pesce fresco del giorno</span><span>Antipasti di mare</span><span>Primi di pesce</span><span>Grigliata del giorno</span><span>Frittura di paranza</span><span>Dolci della casa</span><span>Selezione di vini</span>
+  </div>
+</div>
+
+<!-- Storia -->
+<section class="section" id="storia" aria-label="La nostra storia">
+  <div class="container about__grid">
+    <div class="about__media reveal">
+      <img src="img/about-1.jpg" alt="Atmosfera elegante del ristorante" width="800" height="1000" loading="lazy" onerror="this.classList.add('img-fallback')">
+    </div>
+    <div class="about__copy">
+      <span class="eyebrow">La nostra storia</span>
+      <hr class="hairline">
+      <h2 class="section-title">Il mare, <span class="accent-italic">nel cuore</span> dei Castelli</h2>
+      <p>In Via Don Bosco, a Frascati, il Ristorante Fontana Vecchia è da anni il punto di riferimento per chi cerca la cucina di mare autentica: pesce fresco, materia prima selezionata e pietanze curate nei minimi dettagli.</p>
+      <p>La gestione familiare, guidata da Fabrizia, accoglie gli ospiti con un servizio attento e un'atmosfera che non dimentichi: la prenotazione è obbligatoria, perché ogni tavolo è seguito come si deve.</p>
+      <div class="hero__stats" style="margin-top:34px">
+        <div class="stat">
+          <div class="stat-number">4,7</div>
+          <div class="stat-label">Su Google</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">537</div>
+          <div class="stat-label">Recensioni</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number">484</div>
+          <div class="stat-label">Seguaci Facebook</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Specialità -->
+<section class="section section--light" id="specialita" aria-label="Specialità">
+  <div class="container">
+    <span class="eyebrow">Le specialità</span>
+    <hr class="hairline">
+    <h2 class="section-title">Dalla nostra <span class="accent-italic">cucina</span></h2>
+    <p class="muted" style="max-width:640px">Una cucina di mare di sostanza: dal crudo alla griglia, ogni piatto nasce da materie prime scelte giorno per giorno.</p>
+    <div class="menu-grid">
+      <article class="dish-card dish-card--featured">
+        <img src="img/dishes-1.jpg" alt="Antipasti di mare" width="800" height="600" loading="lazy" onerror="this.classList.add('img-fallback')">
+        <div style="padding:8px 4px 0">
+          <h3>Antipasti di mare</h3>
+          <p>Crudo e cotto, dalla tradizione: un inizio che racconta già la qualità della tavola.</p>
+        </div>
+      </article>
+      <article class="dish-card">
+        <img src="img/dishes-2.jpg" alt="Primi di pesce" width="400" height="400" loading="lazy" onerror="this.classList.add('img-fallback')">
+        <div>
+          <h3>Primi di pesce</h3>
+          <p>Pappardelle, spaghetti e risotti di mare, mantecati al momento.</p>
+        </div>
+      </article>
+      <article class="dish-card">
+        <img src="img/dishes-3.jpg" alt="Grigliata del giorno" width="400" height="400" loading="lazy" onerror="this.classList.add('img-fallback')">
+        <div>
+          <h3>Grigliata del giorno</h3>
+          <p>Il pesce del giorno, con una cottura semplice che esalta il sapore.</p>
+        </div>
+      </article>
+      <article class="dish-card">
+        <img src="img/dishes-4.jpg" alt="Frittura di paranza" width="400" height="400" loading="lazy" onerror="this.classList.add('img-fallback')">
+        <div>
+          <h3>Frittura di paranza</h3>
+          <p>Croccante e leggera, perfetta da condividere in compagnia.</p>
+        </div>
+      </article>
+      <article class="dish-card">
+        <img src="img/gallery-6.jpg" alt="Dolci della casa" width="400" height="400" loading="lazy" onerror="this.classList.add('img-fallback')">
+        <div>
+          <h3>Dolci della casa</h3>
+          <p>Una chiusura come si deve, con i dolci preparati con cura.</p>
+        </div>
+      </article>
+      <article class="dish-card">
+        <img src="img/gallery-3.jpg" alt="Selezione di vini" width="400" height="400" loading="lazy" onerror="this.classList.add('img-fallback')">
+        <div>
+          <h3>Selezione di vini</h3>
+          <p>Bollicine e bianchi pensati per accompagnare ogni piatto di mare.</p>
+        </div>
+      </article>
+    </div>
+    <p class="menu-note">Il menù cambia con il pescato del giorno — chiama per conoscere le proposte.</p>
+  </div>
+</section>
+
+<!-- Galleria -->
+<section class="section" id="galleria" aria-label="Galleria">
+  <div class="container">
+    <span class="eyebrow">Galleria</span>
+    <hr class="hairline">
+    <h2 class="section-title">Atmosfera e <span class="accent-italic">piatti</span></h2>
+    <div class="gallery-scroll" id="gallery">
+      <figure><img src="img/gallery-1.jpg" alt="Antipasti di mare serviti" width="600" height="750" loading="lazy" data-gallery="img/gallery-1.jpg" onerror="this.classList.add('img-fallback')"><figcaption>Antipasti di mare</figcaption></figure>
+      <figure><img src="img/gallery-2.jpg" alt="Piatto di pesce" width="600" height="750" loading="lazy" data-gallery="img/gallery-2.jpg" onerror="this.classList.add('img-fallback')"><figcaption>Il pesce del giorno</figcaption></figure>
+      <figure><img src="img/gallery-5.jpg" alt="Primo piatto di mare" width="600" height="750" loading="lazy" data-gallery="img/gallery-5.jpg" onerror="this.classList.add('img-fallback')"><figcaption>Primi di mare</figcaption></figure>
+      <figure><img src="img/gallery-4.jpg" alt="La brigata in cucina" width="600" height="750" loading="lazy" data-gallery="img/gallery-4.jpg" onerror="this.classList.add('img-fallback')"><figcaption>La nostra cucina</figcaption></figure>
+      <figure><img src="img/gallery-3.jpg" alt="Calici e vino" width="600" height="750" loading="lazy" data-gallery="img/gallery-3.jpg" onerror="this.classList.add('img-fallback')"><figcaption>Calici in tavola</figcaption></figure>
+      <figure><img src="img/hero-alt.jpg" alt="Tavola apparecchiata" width="600" height="750" loading="lazy" data-gallery="img/hero-alt.jpg" onerror="this.classList.add('img-fallback')"><figcaption>La sala</figcaption></figure>
+    </div>
+    <p class="swipe-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 11l-4 4 4 4M5 15h11a4 4 0 000-8h-1"/></svg>Scorri per vedere tutto</p>
+  </div>
+</section>
+
+<!-- Recensioni -->
+<section class="section section--light" id="recensioni" aria-label="Recensioni">
+  <div class="container">
+    <span class="eyebrow">Recensioni</span>
+    <hr class="hairline">
+    <div class="reviews__head">
+      <div>
+        <h2 class="section-title">Chi è stato a tavola <span class="accent-italic">racconta</span></h2>
+        <p class="muted">Le recensioni dei nostri ospiti su Google.</p>
+      </div>
+      <div class="rating-big">4,7<span style="font-size:1.4rem;color:var(--gold)">/5</span></div>
+    </div>
+    <div class="reviews__carousel" id="reviewsCarousel">
+      <div class="reviews__track" id="reviewsTrack">
+        <div class="review-card"><div class="review-card__inner">
+          <blockquote>"Semplicemente perfetto. Le tante persone che da tanti anni si affidano a Fabrizia e a tutta la squadra."</blockquote>
+          <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+          <footer>Francesca N. — recensione Google</footer>
+        </div></div>
+        <div class="review-card"><div class="review-card__inner">
+          <blockquote>"Cercate la perfezione, la pulizia, l'educazione e ovviamente ottimo cibo: l'avete trovato."</blockquote>
+          <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+          <footer>Alessia di G. — recensione Google</footer>
+        </div></div>
+        <div class="review-card"><div class="review-card__inner">
+          <blockquote>"Tutto fresco e buonissimo, proprietaria e cameriere gentilissimi e disponibili."</blockquote>
+          <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+          <footer>Recensione Google</footer>
+        </div></div>
+        <div class="review-card"><div class="review-card__inner">
+          <blockquote>"Ottimo cibo, tanta varietà di pietanze. Ottime le pietanze di pesce."</blockquote>
+          <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+          <footer>Recensione Google</footer>
+        </div></div>
+        <div class="review-card"><div class="review-card__inner">
+          <blockquote>"Esperienza incredibile. Abbiamo conosciuto questo ristorante per la comunione della figlia di carissimi amici."</blockquote>
+          <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+          <footer>Fabio P. — recensione Google</footer>
+        </div></div>
+      </div>
+    </div>
+    <div class="reviews__dots" id="reviewsDots" role="tablist" aria-label="Scorri recensioni"></div>
+  </div>
+</section>
+
+<!-- Contatti -->
+<section class="section" id="contatti" aria-label="Contatti">
+  <div class="container">
+    <span class="eyebrow">Contatti</span>
+    <hr class="hairline">
+    <h2 class="section-title">Vieni a <span class="accent-italic">trovarci</span></h2>
+    <div class="contact__grid">
+      <div>
+        <div class="contact__item">
+          <h3>Prenotazioni</h3>
+          <p>La prenotazione è obbligatoria.</p>
+          <p style="margin-top:6px"><a href="tel:+39069419788" style="font-family:var(--font-display);font-size:1.7rem;color:var(--gold-soft)">06 941 9788</a></p>
+        </div>
+        <div class="contact__item">
+          <h3>Indirizzo</h3>
+          <p>Via Don Bosco, 61 — 00044 Frascati (RM)</p>
+        </div>
+        <div class="contact__item">
+          <h3>Orari</h3>
+          <table class="hours-table">
+            <tr data-day="1"><td>Lunedì</td><td>12:30–15:00 · 19:30–23:00</td></tr>
+            <tr data-day="2"><td>Martedì</td><td>12:30–15:00 · 19:30–23:00</td></tr>
+            <tr data-day="3"><td>Mercoledì</td><td>12:30–15:00 · 19:30–23:00</td></tr>
+            <tr data-day="4"><td>Giovedì</td><td>12:30–15:00 · 19:30–23:00</td></tr>
+            <tr data-day="5"><td>Venerdì</td><td>12:30–15:00 · 19:30–23:00</td></tr>
+            <tr data-day="6"><td>Sabato</td><td>12:30–15:00 · 19:30–23:00</td></tr>
+            <tr data-day="7"><td>Domenica</td><td>12:30–15:00 · 19:30–23:00</td></tr>
+          </table>
+          <p class="hours-note">Orario indicativo — chiama per confermare la disponibilità.</p>
+        </div>
+      </div>
+      <div>
+        <div class="contact__item">
+          <h3>Dove siamo</h3>
+        </div>
+        <div class="map-wrap">
+          <iframe id="mapFrame" data-src="https://www.google.com/maps?q=Via+Don+Bosco+61+Frascati+RM&output=embed" title="Mappa — Via Don Bosco 61, Frascati" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <p class="hours-note" style="margin-top:14px">A due passi dal centro di Frascati, con parcheggio nelle vicinanze.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a href="#top" class="wordmark" style="font-size:1.5rem">Fontana <em>Vecchia</em></a>
+        <p style="margin-top:14px">Ristorante di pesce — Via Don Bosco, 61, Frascati (RM)</p>
+        <p style="margin-top:6px"><a href="tel:+39069419788">06 941 9788</a></p>
+      </div>
+      <div>
+        <h4>Esplora</h4>
+        <p><a href="#storia">La storia</a></p>
+        <p><a href="#specialita">Specialità</a></p>
+        <p><a href="#galleria">Galleria</a></p>
+        <p><a href="#recensioni">Recensioni</a></p>
+      </div>
+      <div>
+        <h4>Informazioni</h4>
+        <p><a href="privacy.html">Privacy Policy</a></p>
+        <p><a href="#contatti">Contatti</a></p>
+        <p><a href="#top">Torna su</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Ristorante Fontana Vecchia — Frascati</span>
+      <span>Prenotazione obbligatoria · 06 941 9788</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Cookie banner -->
+<div id="cookieBanner" style="position:fixed;bottom:0;left:0;right:0;z-index:960;background:var(--ink);border-top:1px solid rgba(198,166,100,0.3);padding:16px 20px;display:none">
+  <div class="container" style="display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+    <p style="font-size:0.85rem;color:var(--muted);max-width:640px">Questo sito usa cookie tecnici e la mappa di Google Maps. Cliccando "Accetta" consenti il caricamento della mappa. Leggi la <a href="privacy.html" style="text-decoration:underline;color:var(--gold-soft)">Privacy Policy</a>.</p>
+    <div style="display:flex;gap:10px">
+      <button id="cookieAccept" class="btn btn--gold" style="padding:10px 20px">Accetta</button>
+      <button id="cookieDecline" class="btn btn--outline" style="padding:10px 20px">Rifiuta</button>
+    </div>
+  </div>
+</div>
+
+<!-- Sticky CTA mobile -->
+<div class="sticky-cta" id="stickyCta">
+  <a href="tel:+39069419788" class="btn btn--gold">Chiama</a>
+  <a href="#contatti" class="btn btn--outline">Orari</a>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Anteprima immagine">
+  <button class="lightbox__btn lightbox__close" id="lbClose" aria-label="Chiudi">×</button>
+  <button class="lightbox__btn lightbox__prev" id="lbPrev" aria-label="Immagine precedente">‹</button>
+  <img id="lbImg" src="" alt="Anteprima">
+  <button class="lightbox__btn lightbox__next" id="lbNext" aria-label="Immagine successiva">›</button>
+</div>
+
+<!-- Script sincrono dei delay hero: PRIMA del paint, MAI in DOMContentLoaded -->
+<script>
+(function () {
+  var words = document.querySelectorAll('#heroTitle .word span');
+  words.forEach(function (el, i) {
+    el.style.animationDelay = (0.35 + i * 0.09) + 's';
+  });
+})();
+</script>
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/vendor/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/animations.js" defer></script>
+</body>
+</html>
