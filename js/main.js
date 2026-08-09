@@ -184,34 +184,6 @@
     restart();
   }
 
-  /* ---------- Cookie banner + mappa differita ---------- */
-  var banner = document.getElementById('cookieBanner');
-  var mapFrame = document.getElementById('mapFrame');
-  function loadMap() {
-    if (mapFrame && !mapFrame.getAttribute('src')) {
-      mapFrame.setAttribute('src', mapFrame.getAttribute('data-src'));
-    }
-  }
-  if (banner) {
-    var consent = null;
-    try { consent = localStorage.getItem('maps_consent'); } catch (e) {}
-    if (consent === '1') {
-      banner.style.display = 'none';
-      loadMap();
-    } else {
-      banner.style.display = 'block';
-    }
-    document.getElementById('cookieAccept').addEventListener('click', function () {
-      try { localStorage.setItem('maps_consent', '1'); } catch (e) {}
-      banner.style.display = 'none';
-      loadMap();
-    });
-    document.getElementById('cookieDecline').addEventListener('click', function () {
-      try { localStorage.setItem('maps_consent', '0'); } catch (e) {}
-      banner.style.display = 'none';
-    });
-  }
-
   /* ---------- Sticky CTA mobile ---------- */
   var sticky = document.getElementById('stickyCta');
   if (sticky) {
